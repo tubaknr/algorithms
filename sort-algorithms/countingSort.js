@@ -6,6 +6,7 @@ Output için boş dizi oluşturulur.
 Counter üzerinde dönülürken, her sayıdan kaçar tane olduğu da görülmüş olur,
 her sayı, kaydedilmiş olan kendi miktarinca yazılır.
 böylece sıralanmış dizi elde edilir.
+Big O Average Case O(n + k)
 */
 
 function countingSort(array) {
