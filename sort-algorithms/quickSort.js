@@ -3,7 +3,7 @@ Nasıl Çalışır?
 Bir pivot belirlenir. 
 Pivottan küçükler pivotun solunda, 
 büyükler sağında kümelenirler.
-
+Big O Average Case O(n logn)
 */
 
 function quickSort(arr, low = 0, high = arr.length - 1) {
