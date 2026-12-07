@@ -4,6 +4,7 @@ Dizideki tüm sayılar ikili ikili karşılaştırılırlar.
 Sağdaki eleman soldakinden küçükse yer değişirler, böylelikle
 Büyük olanlar sağda kümelenir, küçük olanlar solda.
 Bu şekilde tüm dizi boyunca bu döngü terkar eder.
+Big O Average Case: O(n^2)
 */
 
 function bubbleSort(array) {
