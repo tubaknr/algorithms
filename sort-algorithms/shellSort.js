@@ -5,6 +5,7 @@ birbirinden gep kadar uzakta olan elemanlar kendi aralarında sıralanır.
 giderek gap değeri küçültülür. 
 bu işlem tekraralnır. 
 gap 1 olana kadar devam eder. 
+Big O Time Comp: O(n log^2 n)
 */
 
 function shellSort(array) {
