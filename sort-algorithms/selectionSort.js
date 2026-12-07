@@ -3,6 +3,7 @@ en baştaki eleman en küçük eleman olarak seçilir. tüm dizi üzerinde dön�
 en küçük seçilen elemandan daha küçüğü varsa, yeni en küçük o elemanın indisi olur.
 eski en küçük ile yeni en üçük yer değiştirirler.
 bu şekilde dizi sıralanır.
+Big O Time complexity: O(n^2)
 */
 
 function selectionSort(array) {
